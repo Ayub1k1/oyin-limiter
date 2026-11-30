@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Game Limiter</string>
+    <string name="guard_desc">Kunlik o\'yin vaqtini cheklaydi. Qaysi ilova ochiqligini aniqlaydi va dasturni parolsiz o\'chirib qo\'yishning oldini olish uchun Sozlamalar ekranlaridagi matnni tekshiradi. Hech qanday ma\'lumot saqlanmaydi va internetga yuborilmaydi.</string>
+</resources>
